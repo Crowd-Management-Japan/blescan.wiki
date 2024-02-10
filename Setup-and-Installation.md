@@ -8,6 +8,13 @@ You can choose the (integer) ids however you like, but an easy way is just enume
 If you have 50 devices you use `id`s 1 to 50.  
 As this `id` differs from device to device, this site uses `<id>` as a placeholder for the corresponding `ìd` of the raspberry that you are working on.
 
+## Dependencies
+
+To use the blescan-software like described in this manual you need to have the following packages installed:
+- git
+- python3
+- python3-venv
+
 ## Setup using blescan-backend
 
 First, install and run the backend. For detailed information, have a look at the readme and wiki of the [blescan-backend](https://github.com/Crowd-Management-Japan/blescan-backend) project.  
@@ -25,3 +32,10 @@ run `$ chmod +x install.sh`
 
 - Execute the script  
 run `$ ./install.sh`
+
+## Setup without blescan-backend
+
+- Clone the repository manually:  
+`$ git clone https://github.com/Crowd-Management-Japan/blescan`
+- move into the folder with `$ cd blescan` and run  
+`$ ./etc/install.sh`  

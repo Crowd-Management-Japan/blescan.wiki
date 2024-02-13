@@ -12,7 +12,6 @@ This may help scientists, that are not fluent in linux or with python in general
 
 These sites contain parts for using blescan with and without [blescan-backend](https://github.com/Crowd-Management-Japan/blescan-backend), but we strongly recommend using it, even with only a few devices.
 
-- [Setup and Installation]() TODO add link
-- [Configuration]() TODO add link
-- [How to use]() TODO add link
+- [Setup and Installation](https://github.com/Crowd-Management-Japan/blescan/wiki/Setup-and-Installation)
+- [Configuration](https://github.com/Crowd-Management-Japan/blescan/wiki/Configuration)
 - [Developing Information]() TODO add link

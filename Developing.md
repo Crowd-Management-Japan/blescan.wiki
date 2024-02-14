@@ -36,6 +36,10 @@ After some time beacon `2` is also present. Don't save.
 After some more time, beacon `2` is not present anymore. **Save data about the stay of beacon `2`**.  
 After some more time, beacon `1` is also not present anymore. **Save data about the stay of beacon `1`**.
 
+This Diagram shows the rough structure of the main-Thread. 
+![diagram main](https://github.com/Crowd-Management-Japan/blescan/assets/45602290/e9a9d0c8-2071-4337-8696-ce5abd2e7c70)
+
+
 ### Internet and XBee
 
 Both the internet- and the xbee-thread are very similar. 

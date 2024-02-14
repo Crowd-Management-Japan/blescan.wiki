@@ -1,7 +1,13 @@
 This page aims to give an overview of the program structure from a programming point of view.
 It is meant for those who want to develop further on this application to get a basic understanding of the different parts.
 
-## Basic Structure
+The normal way to start blescan is by calling `etc/start.sh`. 
+This will start the `wrapper/blescan-main.py`, which tries to update the config by making a call to the backend.
+Depending on the success of this operation, `blescan/main.py` is called either with the freshly downloaded config in `etc/blescan.conf` or the offline fallback-config `blescan/config.ini`.
+
+![general drawio](https://github.com/Crowd-Management-Japan/blescan/assets/45602290/b566078d-1736-453f-9ee4-1a8efc603650)
+
+## Basic Structure of blescan
 
 The application is split into different parts to create a kind of modular approach.
 This makes it possible to enable and disable different functionalities as one likes e.g. use counting and beacon independently, enable/disable xbee.  

@@ -50,5 +50,19 @@ There is a Queue `message_queue`. While the application is running the thread is
 If this is the case, the element is taken and transmitted (internal `._send_message(message)` call).
 
 #### Integration in the Application
-To make the implementation of internet and xbee connection as smooth and modular as possible, there exist `InternetStorage` and `ZigbeeStorage`. Instances of those are - if enabled in the configuratin - injected to `BleCount`.  
+To make the implementation of internet and xbee connection as smooth and modular as possible, there exist `InternetStorage` and `XbeeStorage`. Instances of those are - if enabled in the configuratin - injected to `BleCount`.  
 They implement the `save_count(...)`-method in a way that the data from `BleCount` is put in the right format (dictionary with the right keys) and then enqueued to the corresponding Controller.
+
+This diagram shows how the Main-Thread interacts with the Internet-/XBee-Thread. This interaction is completely identical for both transmission variants.
+![Diagram of Main-Thread and Internet-/XBee-Thread interaction](https://github.com/Crowd-Management-Japan/blescan/assets/45602290/f69eccd1-03ba-44ba-96a3-f7d4be7f8dcd)
+
+
+### LED-Thread
+
+The LED-thread is very autonomous and is only responsible for the red and green led on the board. It itself starts a separate thread for each LED.  
+In addition to `start()` and `stop()`, like the other threads, it offers the public method `set_state(state, value)` to enable or disable certain states. 
+Possible states are stated in the enum `LEDState`.  
+
+#### LED Loop
+
+The internal loop checks for changes in the current state. If there are changes, it checks via `get_green_function(state)` (respectively `get_red_function(state)`) which pattern to use for the green and red LED.

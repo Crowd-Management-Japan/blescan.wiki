@@ -14,4 +14,5 @@ These sites contain parts for using blescan with and without [blescan-backend](h
 
 - [Setup and Installation](https://github.com/Crowd-Management-Japan/blescan/wiki/Setup-and-Installation)
 - [Configuration](https://github.com/Crowd-Management-Japan/blescan/wiki/Configuration)
-- [Developing Information]() TODO add link
+- [Practical Usage Example]() TODO add Link
+- [Developing Information](https://github.com/Crowd-Management-Japan/blescan/wiki/Developing)

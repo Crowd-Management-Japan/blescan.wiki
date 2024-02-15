@@ -35,6 +35,8 @@ run `$ ./install.sh`
 
 ## Setup without blescan-backend
 
+TODO finish this part.
+
 - Clone the repository manually:  
 `$ git clone https://github.com/Crowd-Management-Japan/blescan`
 - move into the folder with `$ cd blescan` and run  

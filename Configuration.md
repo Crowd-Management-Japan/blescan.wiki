@@ -1,7 +1,6 @@
 ## Configuration
 blescan offers an easy possibility to configure the program.
-As program argument you can pass a config-file, which will be read at startup:  
-`$ python blescan/main.py [path_to_config]`.  
+When installed without the backend you need to edit `blescan/config.ini`. This is the file which is being read on startup.
 Values that are not present inside this file will be filled with default values in `blescan/config.py`.
 
 Note: To make this process even easier with multiple devices, one of the main purposes of the blescan-backend is to generate configs that will be automatically downloaded when a raspberry boots with an internet connection. 

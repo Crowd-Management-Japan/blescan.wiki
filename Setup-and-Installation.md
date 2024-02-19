@@ -33,11 +33,31 @@ run `$ chmod +x install.sh`
 - Execute the script  
 run `$ ./install.sh`
 
-## Setup without blescan-backend
+The default installation script from the backend will first run the local installation script and in a second step connect blescan to the server.
 
-TODO finish this part.
+## Setup without blescan-backend
 
 - Clone the repository manually:  
 `$ git clone https://github.com/Crowd-Management-Japan/blescan`
 - move into the folder with `$ cd blescan` and run  
-`$ ./etc/install.sh`  
+`$ ./etc/install_local.sh`  
+
+After this script has finished the installation is done.  
+Blescan will now run without any connection to a backend. 
+The only configuration file that is inspected is in `blescan/config.ini`.
+You can edit it manually.
+To run blescan either just reboot the device or execute the command
+`$ sudo systemctl restart blescan.service`.
+
+
+If interested, here is a small explanation what is happening in the installation script:
+- The user is added to the usergroup `bluetooth`. This is necessary to use the bluetooth functionality without using sudo 
+- python environment: 
+Use python-venv to install a virtual environment. 
+This means that all installed packages are installed at an isolated place. 
+You can activate the environment with `$ source .venv/bin/activate` and deactivate with `$ deactivate`.  
+After creating the environment, all dependencies are installed.  
+- systemd service:  
+This will add the `etc/start.sh` script to autostart, which means that it is run when rebooting the device.  
+Afterwards a crontab to reboot every night at 1 am is added.
+- In the end the `etc/install_wrapper.py` is executed, which finishes the installation.

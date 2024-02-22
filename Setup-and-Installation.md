@@ -39,7 +39,13 @@ The default installation script from the backend will first run the local instal
 
 - Clone the repository manually:  
 `$ git clone https://github.com/Crowd-Management-Japan/blescan`
-- move into the folder with `$ cd blescan` and run  
+
+- move into the folder with `$ cd blescan` 
+
+- make the file executable by running
+`$ chmod +x etc/install_local.sh`
+
+-  Execute the installation script  
 `$ ./etc/install_local.sh`  
 
 After this script has finished the installation is done.  

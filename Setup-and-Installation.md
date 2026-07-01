@@ -15,6 +15,10 @@ To use the blescan-software like described in this manual you need to have the f
 - python3
 - python3-venv
 
+## Preface
+
+It is suggest to run blescan on a freshly installed Raspberry Pi to avoid issue with packages dependencies and conflicts with existing software. It has been tested successfully on Raspberry 3B, 4B, and Zero, although it will likely work on newer hardware too. However, there are known issue with the latest Raspbian OSs, so it is recommended to use slightly old distributions. It has been tested on the bookworm distribution (image file available [here](https://downloads.raspberrypi.com/raspios_lite_armhf/images/raspios_lite_armhf-2024-03-13/2024-03-12-raspios-bookworm-armhf-lite.img.xz)). On newer distribution of the Raspbian OS there could be issues related to the dependencies of the bluepy library with the latest Python edition.
+
 ## Setup using blescan-backend
 
 First, install and run the backend. For detailed information, have a look at the readme and wiki of the [blescan-backend](https://github.com/Crowd-Management-Japan/blescan-backend) project.  

@@ -59,7 +59,7 @@ You can edit it manually.
 To run blescan either just reboot the device or execute the command
 `$ sudo systemctl restart blescan.service`.
 
-Note: depending on the packages already installed when blescan is being installed and the system condition you may have to confirm yes once during the installation. Just press `Y` and `enter`.
+Note: depending on the packages already installed when blescan is being installed and the system condition you may have to confirm yes once during the installation. Just type `Y` and `enter`.
 
 
 If interested, here is a small explanation what is happening in the installation script:
